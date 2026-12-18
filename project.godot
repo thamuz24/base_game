@@ -14,6 +14,10 @@ config/name="base_logic"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+ItemDatabase="*res://autoloads/item_database.gd"
+
 [display]
 
 window/stretch/mode="canvas_items"
